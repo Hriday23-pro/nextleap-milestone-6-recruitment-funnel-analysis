@@ -9,7 +9,6 @@ An end-to-end analysis of Zentro Services’ hiring journey, from requisition an
 
 - [Analysis report (40 pages)](Recruitment_Funnel_Report.pdf) — stage definitions, baseline, funnel over time, segments, median cycle times, deep dives, and prioritized recommendations.
 - [SQL analysis](Recruitment_Funnel_Analysis.sql) — 39 numbered SQLite queries in run order, with comments describing each question.
-- [Feedback session guide (49 pages)](Recruitment_Funnel_Feedback_Session_Guide.pdf) — a step-by-step explanation of each query, its result, and its meaning.
 - [Recruitment funnel visual](Recruitment_Funnel.gif).
 
 ![Recruitment funnel visual](Recruitment_Funnel.gif)
