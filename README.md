@@ -5,13 +5,14 @@
 
 An end-to-end analysis of Zentro Services’ hiring journey, from requisition and application through interview, selection, offer, and joining. The case asks where candidates drop out, how long each step takes, and which problems are most actionable for Talent Acquisition.
 
-## Deliverables
+## Project files
 
-- [Read the 40-page analysis report](Recruitment_Funnel_Report.pdf) — stage definitions, baseline, funnel over time, segments, median cycle times, two deep dives, and prioritized recommendations.
-- [Review the numbered SQL queries](Recruitment_Funnel_Analysis.sql) — 39 SQLite queries in run order, with comments describing each question.
-- [View the animated hiring funnel](Recruitment_Funnel.gif).
+- [Analysis report (40 pages)](Recruitment_Funnel_Report.pdf) — stage definitions, baseline, funnel over time, segments, median cycle times, deep dives, and prioritized recommendations.
+- [SQL analysis](Recruitment_Funnel_Analysis.sql) — 39 numbered SQLite queries in run order, with comments describing each question.
+- [Feedback session guide (49 pages)](Recruitment_Funnel_Feedback_Session_Guide.pdf) — a step-by-step explanation of each query, its result, and its meaning.
+- [Recruitment funnel visual](Recruitment_Funnel.gif).
 
-![Animated recruitment funnel](Recruitment_Funnel.gif)
+![Recruitment funnel visual](Recruitment_Funnel.gif)
 
 ## Headline findings
 
